@@ -1,0 +1,12 @@
+body {
+  margin: 0;
+  padding: 0;
+
+  background: 
+    radial-gradient(circle at top left, rgba(33,203,243,0.18), transparent 40%),
+    radial-gradient(circle at bottom right, rgba(0,150,255,0.12), transparent 50%),
+    radial-gradient(circle at center, rgba(40,120,200,0.15), transparent 60%),
+    linear-gradient(135deg, #020c1b 0%, #081b2e 50%, #0f4c75 100%);
+
+  background-attachment: fixed; /* ✅ important for smooth feel */
+}
